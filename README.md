@@ -2,6 +2,8 @@
 
 A responsive React + Vite calculator for estimating monthly loan payments.
 
+Live Demo: https://loan-emi-calculator-ten-flame.vercel.app/
+
 ## Features
 
 - Loan amount, annual interest rate and tenure inputs
